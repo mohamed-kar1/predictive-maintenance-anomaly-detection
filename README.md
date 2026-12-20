@@ -507,4 +507,3 @@ Scripts d'exploration : `src/explore_raw.py` (contrôles de la couche brute), `s
  
 AI4I 2020 Predictive Maintenance Dataset, UCI Machine Learning Repository (jeu synthétique public). Consulter la page du jeu de données pour sa licence et sa citation.
  
-Claude a terminé sa réponse.
