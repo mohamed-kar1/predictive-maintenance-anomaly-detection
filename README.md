@@ -1,21 +1,3 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Readme · MD
 # Predictive Maintenance Anomaly Detection
  
 [![CI](https://github.com/mohamed-kar1/predictive-maintenance-anomaly-detection/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mohamed-kar1/predictive-maintenance-anomaly-detection/actions/workflows/ci.yml)
